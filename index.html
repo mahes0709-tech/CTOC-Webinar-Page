@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <meta name="description" content="FREE Live Webinar — Build Your First Website in 60 Minutes by Code to Career (CTOC). 19 July 2026, 6:00 PM IST. Register now!">
+  <meta name="theme-color" content="#0a0e1a">
+  <link rel="icon" href="logo.jpeg">
+  <title>Build Your First Website in 60 Minutes | CTOC Webinar</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" crossorigin="anonymous">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="bg-shapes" aria-hidden="true">
+    <div class="shape shape--1"></div>
+    <div class="shape shape--2"></div>
+    <div class="shape shape--3"></div>
+  </div>
+
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__live"><span class="live-dot"></span> FREE LIVE WEBINAR</span>
+      <div class="topbar__countdown" aria-label="Countdown">
+        <div class="cd-box"><span id="cd-d">00</span><small>Days</small></div>
+        <div class="cd-box"><span id="cd-h">00</span><small>Hrs</small></div>
+        <div class="cd-box"><span id="cd-m">00</span><small>Min</small></div>
+        <div class="cd-box"><span id="cd-s">00</span><small>Sec</small></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav" id="navbar">
+    <div class="container nav__inner">
+      <a href="#home" class="nav__logo">
+        <div class="logo-ring">
+          <img src="logo.jpeg" alt="CTOC" onerror="this.src='logo.jpeg'">
+        </div>
+        <div class="nav__brand">
+          <strong>CTOC</strong>
+          <span>Code to Career</span>
+        </div>
+      </a>
+
+      <nav class="nav__links" id="navMenu">
+        <a href="#home" class="nav__link active">Home</a>
+        <a href="#about" class="nav__link">About</a>
+        <a href="#agenda" class="nav__link">Agenda</a>
+        <a href="#faq" class="nav__link">FAQ</a>
+        <a href="#register" class="nav__link">Register</a>
+      </nav>
+
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLSecDBqqL5N0FKZ4fREId9NwboXqu7cAXnnfvq0Po-ozmyiORA/viewform?usp=header" class="btn btn--accent hide-mob" target="_blank" rel="noopener noreferrer">Register Now</a>
+      <button class="nav__burger" id="navToggle" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO — BusinessConf style -->
+    <section class="hero" id="home">
+      <div class="container hero__grid">
+        <div class="hero__left" data-aos="fade-right">
+          <div class="event-tag"><i class="fas fa-bolt"></i> Online Event · Google Meet</div>
+          <h1>Build Your First Website in <span class="text-gradient">60 Minutes</span></h1>
+          <p class="hero__desc">Learn HTML &amp; CSS from scratch. Build a responsive landing page live — beginner-friendly, 100% free webinar by <a href="https://ctocacadmey.com/" target="_blank" rel="noopener">Code to Career (CTOC)</a>.</p>
+
+          <div class="hero__checks">
+            <span><i class="fas fa-check"></i> No coding experience needed</span>
+            <span><i class="fas fa-check"></i> Certificate included</span>
+            <span><i class="fas fa-check"></i> Live Q&amp;A</span>
+          </div>
+
+          <div class="hero__actions">
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSecDBqqL5N0FKZ4fREId9NwboXqu7cAXnnfvq0Po-ozmyiORA/viewform?usp=header" class="btn btn--accent btn--lg" target="_blank" rel="noopener noreferrer">
+              <i class="fas fa-ticket-alt"></i> Register Now — FREE
+            </a>
+            <a href="https://wa.me/916383847631" class="btn btn--outline btn--lg" target="_blank" rel="noopener">
+              <i class="fab fa-whatsapp"></i> WhatsApp Us
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__right" data-aos="fade-left" data-aos-delay="150">
+          <div class="event-card">
+            <div class="event-card__date">
+              <span class="event-card__month">JUL</span>
+              <span class="event-card__day">19</span>
+              <span class="event-card__year">2026</span>
+            </div>
+            <div class="event-card__info">
+              <div class="event-card__badge">FREE REGISTRATION</div>
+              <ul>
+                <li><i class="fas fa-clock"></i> <strong>6:00 PM</strong> IST</li>
+                <li><i class="fas fa-video"></i> Online — Google Meet</li>
+                <li><i class="fas fa-hourglass-half"></i> 60 Minutes</li>
+                <li><i class="fas fa-map-marker-alt"></i> Online · India</li>
+              </ul>
+              <a href="https://docs.google.com/forms/d/e/1FAIpQLSecDBqqL5N0FKZ4fREId9NwboXqu7cAXnnfvq0Po-ozmyiORA/viewform?usp=header" class="btn btn--white btn--full" target="_blank" rel="noopener noreferrer">Save My Seat</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Strip -->
+    <section class="stats-strip">
+      <div class="container stats-strip__grid">
+        <div class="stat" data-aos="fade-up" data-aos-delay="100"><strong>100%</strong><span>Beginner Friendly</span></div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="200"><strong>FREE</strong><span>Webinar Entry</span></div>
+        <div class="stat" data-aos="fade-up" data-aos-delay="300"><strong>24/7 h</strong><span>Support Response</span></div>
+      </div>
+    </section>
+
+    <!-- About Webinar -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow">About The Webinar</span>
+          <h2>What This Session Is About</h2>
+          <p>No Experience? No Problem. Start your web development journey in one powerful live session.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="50">
+            <div class="feature-card__icon"><i class="fab fa-html5"></i></div>
+            <h3>HTML &amp; CSS Basics</h3>
+            <p>Learn tags, structure, colors &amp; layout from absolute zero.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-card__icon"><i class="fas fa-laptop-code"></i></div>
+            <h3>Live Landing Page Build</h3>
+            <p>Watch and follow along as we code a real website together.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="feature-card__icon"><i class="fas fa-seedling"></i></div>
+            <h3>Beginner Friendly</h3>
+            <p>Simple steps — no laptop? We guide you on mobile too.</p>
+          </article>
+          <article class="feature-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-card__icon"><i class="fas fa-comments"></i></div>
+            <h3>Live Q&amp;A</h3>
+            <p>Ask mentors anything about web dev &amp; your career path.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Agenda / What You'll Learn -->
+    <section class="section section--dark" id="agenda">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow">Event Agenda</span>
+          <h2>What You'll Learn</h2>
+        </div>
+        <div class="agenda">
+          <div class="agenda__item" data-aos="fade-up" data-aos-delay="50">
+            <div class="agenda__time">01</div>
+            <div class="agenda__body">
+              <h3>HTML Basics</h3>
+              <p>Tags, headings, links &amp; page structure</p>
+            </div>
+          </div>
+          <div class="agenda__item" data-aos="fade-up" data-aos-delay="100">
+            <div class="agenda__time">02</div>
+            <div class="agenda__body">
+              <h3>CSS Basics</h3>
+              <p>Colors, fonts, spacing &amp; responsive layout</p>
+            </div>
+          </div>
+          <div class="agenda__item" data-aos="fade-up" data-aos-delay="150">
+            <div class="agenda__time">03</div>
+            <div class="agenda__body">
+              <h3>Website Structure</h3>
+              <p>How professional pages are organized</p>
+            </div>
+          </div>
+          <div class="agenda__item" data-aos="fade-up" data-aos-delay="200">
+            <div class="agenda__time">04</div>
+            <div class="agenda__body">
+              <h3>Landing Page Design</h3>
+              <p>Build a modern page live during the session</p>
+            </div>
+          </div>
+          <div class="agenda__item" data-aos="fade-up" data-aos-delay="250">
+            <div class="agenda__time">05</div>
+            <div class="agenda__body">
+              <h3>Career Roadmap</h3>
+              <p>Next steps in web development &amp; placements</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Who Can Join + Bonus -->
+    <section class="section" id="who">
+      <div class="container split-grid">
+        <div data-aos="fade-right">
+          <span class="eyebrow">Audience</span>
+          <h2>Who Can Join?</h2>
+          <ul class="tick-list">
+            <li><i class="fas fa-check-circle"></i> Students &amp; Freshers</li>
+            <li><i class="fas fa-check-circle"></i> Complete Beginners</li>
+            <li><i class="fas fa-check-circle"></i> Job Seekers</li>
+            <li><i class="fas fa-check-circle"></i> Anyone interested in Web Development</li>
+          </ul>
+        </div>
+        <div class="bonus-box" data-aos="fade-left">
+          <span class="eyebrow">Free Bonuses</span>
+          <h2>What You Get</h2>
+          <ul class="bonus-list">
+            <li><i class="fas fa-certificate"></i> Certificate of Participation</li>
+            <li><i class="fas fa-file-pdf"></i> HTML &amp; CSS Notes (PDF)</li>
+            <li><i class="fas fa-route"></i> Web Development Roadmap</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- About CTOC / Mentor -->
+    <section class="section section--dark" id="mentor">
+      <div class="container">
+        <div class="mentor-block" data-aos="fade-up">
+          <div class="mentor-block__visual">
+            <div class="logo-ring logo-ring--lg">
+              <img src="logo.jpeg" alt="CTOC" onerror="this.src='logo.jpeg'">
+            </div>
+          </div>
+          <div class="mentor-block__content">
+            <span class="eyebrow">Hosted By</span>
+            <h2>Code to Career — CTOC</h2>
+            <p>CTOC is a student-friendly platform helping freshers become placement-ready. We offer resume building, LinkedIn optimization, portfolio websites &amp; placement guidance — starting from just <strong>₹49</strong>.</p>
+            <p class="mentor-motto">"No Experience? No Problem." — Built by students, for students.</p>
+            <div class="mentor-pills">
+              <span>🎯 Career Focused</span>
+              <span>🎓 Beginner Friendly</span>
+              <span>🔥 Real Projects</span>
+            </div>
+            <a href="https://ctocacademy.vercel.app/" class="btn btn--outline" target="_blank" rel="noopener">Visit Our Website <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="eyebrow">FAQ</span>
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq" data-aos="fade-up">
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Is the webinar free? <i class="fas fa-plus"></i></button>
+            <div class="faq__a"><p>Yes! 100% free. Register, join live, and get your certificate — no hidden charges.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Will I get a certificate? <i class="fas fa-plus"></i></button>
+            <div class="faq__a"><p>Yes, all participants receive a CTOC Certificate of Participation — great for LinkedIn &amp; resume.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Do I need coding experience? <i class="fas fa-plus"></i></button>
+            <div class="faq__a"><p>No! CTOC is 100% beginner friendly. No experience, no laptop needed — we guide you step by step.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">Will the recording be available? <i class="fas fa-plus"></i></button>
+            <div class="faq__a"><p>Yes, registered attendees get access to the recording and HTML/CSS notes after the session.</p></div>
+          </div>
+          <div class="faq__item">
+            <button class="faq__q" aria-expanded="false">How do I contact CTOC? <i class="fas fa-plus"></i></button>
+            <div class="faq__a"><p>WhatsApp us at <a href="https://wa.me/916383847631">+91 63838 47631</a> or DM on Instagram <a href="https://instagram.com/ctoc_careers" target="_blank" rel="noopener">@ctoc_careers</a>. We respond quickly!</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration -->
+    <section class="section section--register" id="register">
+      <div class="container">
+        <div class="register-cta" data-aos="fade-up">
+          <div class="register-cta__icon"><i class="fas fa-ticket-alt"></i></div>
+          <span class="eyebrow">Limited Seats</span>
+          <h2>Register for FREE Webinar</h2>
+          <p>Click below to open the registration form. Takes less than 1 minute — join link sent via WhatsApp &amp; email.</p>
+          <ul class="register-cta__perks">
+            <li><i class="fas fa-check"></i> 100% Free</li>
+            <li><i class="fas fa-check"></i> Certificate Included</li>
+            <li><i class="fas fa-check"></i> Beginner Friendly</li>
+          </ul>
+          <a
+            href="https://docs.google.com/forms/d/e/1FAIpQLSecDBqqL5N0FKZ4fREId9NwboXqu7cAXnnfvq0Po-ozmyiORA/viewform?usp=header"
+            class="btn btn--accent btn--lg register-cta__btn"
+            target="_blank"
+            rel="noopener noreferrer">
+            <i class="fas fa-external-link-alt"></i> Open Registration Form
+          </a>
+          <small class="register-cta__note">Opens in a new tab · Google Form</small>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="logo-ring logo-ring--sm">
+          <img src="logo.jpeg" alt="" onerror="this.src='logo.jpeg'">
+        </div>
+        <div>
+          <strong>Code to Career — CTOC</strong>
+          <span>Placement &amp; Digital Growth · Online · India</span>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4>Contact</h4>
+        <a href="https://wa.me/916383847631"><i class="fab fa-whatsapp"></i> +91 63838 47631</a>
+        <a href="https://www.instagram.com/ctoc_academy?igsh=MWZiOHB4anI5NGV0NA==" target="_blank" rel="noopener"><i class="fab fa-instagram"></i> @ctoc_academy</a>
+        <a href="https://ctocacadmey.com/" target="_blank" rel="noopener"><i class="fas fa-globe"></i> ctocacademy.com</a>
+      </div>
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <a href="#register">Register</a>
+        <a href="#packages">Packages</a>
+        <a href="#faq">FAQ</a>
+        <a href="https://ctocacadmey.com/" target="_blank" rel="noopener">Main Website</a>
+      </div>
+      <div class="footer__col">
+        <h4>How It Works</h4>
+        <p>1. DM us your need</p>
+        <p>2. Pay &amp; share details</p>
+        <p>3. Get delivery in 24/7h</p>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>&copy; 2026 Code to Career (CTOC). All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Floating Actions -->
+  <a href="https://wa.me/916383847631" class="fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+  <button class="fab-top" id="scrollTop" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+  <div class="mob-bar" id="mobBar">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSecDBqqL5N0FKZ4fREId9NwboXqu7cAXnnfvq0Po-ozmyiORA/viewform?usp=header" class="btn btn--accent btn--full" target="_blank" rel="noopener noreferrer"><i class="fas fa-ticket-alt"></i> Register Free</a>
+  </div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js" crossorigin="anonymous"></script>
+  <script src="script.js"></script>
+</body>
+</html>

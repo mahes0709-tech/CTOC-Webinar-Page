@@ -1,0 +1,8 @@
+{
+  "version": 2,
+  "name": "ctoc-webinar",
+  "buildCommand": null,
+  "outputDirectory": ".",
+  "cleanUrls": true,
+  "trailingSlash": false
+}
